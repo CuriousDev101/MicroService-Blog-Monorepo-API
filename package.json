@@ -1,0 +1,15 @@
+{
+  "name": "micro-blog",
+  "private": true,
+  "scripts": {
+    "start": "pnpm -r run start",
+    "dev": "pnpm -r run dev",
+    "build": "pnpm -r run build"
+  },
+  "dependencies": {
+    "@types/node": "^25.5.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
